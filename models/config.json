@@ -1,0 +1,21 @@
+{
+  "policy": "global_threshold",
+  "threshold": 0.675,
+  "fp_cost": 50.0,
+  "model": "Boosting (scale_pos_weight)",
+  "features": [
+    "amount",
+    "log_amount",
+    "amount_vs_avg",
+    "hour",
+    "is_odd_hour",
+    "is_new_beneficiary",
+    "device_changed",
+    "txns_last_hour",
+    "failed_attempts_last_hour",
+    "is_collect_request",
+    "beneficiary_age_days",
+    "balance_drain_ratio",
+    "category_code"
+  ]
+}

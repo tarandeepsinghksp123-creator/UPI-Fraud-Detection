@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+.env
+
+data/*.csv
+reports/test_scored.csv
+
+.DS_Store
+Thumbs.db

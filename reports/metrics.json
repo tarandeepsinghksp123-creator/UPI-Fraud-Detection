@@ -1,0 +1,43 @@
+{
+  "selected_model": "Boosting (scale_pos_weight)",
+  "policy": "global_threshold",
+  "threshold": 0.675,
+  "fp_cost_rs": 50.0,
+  "test_precision": 0.9601,
+  "test_recall": 0.9093,
+  "test_f1": 0.934,
+  "test_pr_auc": 0.9388,
+  "confusion": {
+    "TP": 361,
+    "FP": 15,
+    "FN": 36,
+    "TN": 39588
+  },
+  "cost_no_model_rs": 1535604.7899999998,
+  "cost_default_0.5_rs": 35061.09,
+  "cost_tuned_rs": 35061.09,
+  "savings_vs_no_model_pct": 97.7,
+  "savings_vs_default_pct": 0.0,
+  "comparison": [
+    {
+      "model": "RandomForest (class_weight)",
+      "val_pr_auc": 0.9491,
+      "test_pr_auc": 0.9373
+    },
+    {
+      "model": "Boosting (scale_pos_weight)",
+      "val_pr_auc": 0.9558,
+      "test_pr_auc": 0.9427
+    },
+    {
+      "model": "Boosting (no imbalance fix)",
+      "val_pr_auc": 0.9536,
+      "test_pr_auc": 0.942
+    },
+    {
+      "model": "Boosting (SMOTE)",
+      "val_pr_auc": 0.9086,
+      "test_pr_auc": 0.8934
+    }
+  ]
+}
